@@ -1,0 +1,6 @@
+{
+  "name": "trippy",
+  "description": "A Claude Code mod that makes the terminal breathe, wave and shift colour for a while.",
+  "owner": { "name": "jasonadams1326" },
+  "plugins": [{ "name": "trippy", "source": "./" }]
+}
